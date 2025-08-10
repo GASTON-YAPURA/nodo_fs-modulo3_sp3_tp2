@@ -1,0 +1,23 @@
+{
+  "name": "src",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Gaston",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GASTON-YAPURA/nodo_fs-modulo3_sp3_tp2.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/GASTON-YAPURA/nodo_fs-modulo3_sp3_tp2/issues"
+  },
+  "homepage": "https://github.com/GASTON-YAPURA/nodo_fs-modulo3_sp3_tp2#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
